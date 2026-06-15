@@ -1,0 +1,82 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: #fababa;
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+header {
+  margin: 1%;
+  padding: 1%;
+  width: 98%;
+  height: 10vh;
+  background-color: #ff5555;
+  border: 5px solid #57423f;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#title {
+  background-color: #ff5555;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 10%;
+}
+
+#logo {
+  width: 3rem;
+  border: 5px solid #57423f;
+  /* border-radius: 50%; */
+  background-color: #bfa5a2;
+}
+
+#title h1 {
+  padding: 1.5%;
+  border: 2px solid #57423f;
+  border-radius: 10%;
+  box-shadow: #57423f 5px 5.5px 1px;
+  background-color: #bfa5a2;
+  font-size: xx-large;
+  font-weight: 500;
+  align-self: flex-start;
+  transition: all ease-out 0.25s ;
+}
+
+#title h1:hover
+{
+  font-size: 2.25rem;
+}
+
+#nav
+{
+  background-color: #ff5555;
+  font-size: large;
+  font-weight: 500;
+  align-self: center;
+  transition: all ease-out 0.25s ;
+}
+
+#nav:hover
+{
+  font-size: x-large;
+}
+
+#login_button
+{
+  font-size: large;
+  font-weight: 500;
+  background-color: #ff5555;
+  transition: all ease-out 0.25s ;
+}
+
+#login_button:hover
+{
+  font-size: x-large;
+}
